@@ -1,0 +1,5 @@
+{
+  "servers": {
+    "whichportal": { "type": "http", "url": "https://whichportal.com/mcp" }
+  }
+}

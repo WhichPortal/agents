@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.WhichPortal/whichportal",
+  "title": "WhichPortal",
+  "description": "Find which US cashback or points shopping portal pays the most at any store, before you buy.",
+  "version": "1.0.0",
+  "websiteUrl": "https://whichportal.com",
+  "repository": { "url": "https://github.com/WhichPortal/whichportal", "source": "github" },
+  "remotes": [ { "type": "streamable-http", "url": "https://whichportal.com/mcp" } ]
+}
