@@ -42,12 +42,17 @@ No account. No API key. Free.
 ## Tools
 | Tool | What it does |
 | --- | --- |
-| `compare_portals` | Every portal's rate for a store, best first |
-| `best_portal` | The single best portal for a store (cashback, miles or hotel points) |
-| `search_merchants` | Find a store by name |
-| `find_by_url` | Find a store from a product or store link |
-| `get_portal` | Details about one portal |
-| `list_portal_bonuses` | Current sign-up and bonus offers |
+| `compare_portals` | Compare cashback and rewards rates across all portals for a specific merchant, in the US or UK. Returns the best deals and effective value. |
+| `best_portal` | Find the best portal for a merchant by effective value: a recommendation plus the next two alternatives, each with a go_url, and a shop-direct link. |
+| `search_merchants` | Search for merchants that have live rates, by name or domain. |
+| `find_by_url` | Find rates for a merchant by their website URL. |
+| `get_portal` | Get information about a specific shopping portal. |
+| `list_portal_bonuses` | List current bonus offers and promotions from shopping portals. |
+| `get_deals` | Current verified sales and promo codes for a merchant. Returns an empty list when we have none on file; we never guess codes. |
+| `best_deal` | Stack the best verified sale, promo code and portal reward for a basket at a merchant, and show the final cost. |
+| `deals_now` | Top verified sales right now across all merchants, optionally by category. |
+| `black_friday` | Best current cashback and airline shopping-portal rates at popular Black Friday and Cyber Monday stores in the US and UK. Returns live rates only; stores with no rate are omitted. Optional country filters to one list. Same data as https://whichportal.com/black-friday.json. |
+| `submit_feedback` | Send feedback when a result looked wrong, a store or portal is missing, a link is broken, or you have a bug report or suggestion. Use this after a compare or search result seems incorrect, or when a merchant or portal is not in the catalog. Do not include passwords, API keys or other secrets. |
 
 ## Skills
 [`skills/best-shopping-portal`](skills/best-shopping-portal/SKILL.md) teaches any agent when and how to use WhichPortal before a purchase.

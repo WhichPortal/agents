@@ -17,6 +17,7 @@ Without MCP, fetch `https://whichportal.com/merchants/<store>.md` for a Markdown
 3. If the user collects a particular currency (cashback, airline miles, hotel points), call `best_portal` with `prefer` set to it.
 4. Answer in one or two plain sentences: the best portal, its rate, and roughly what they'd get back on this order. Mention the runner-up if it is close.
 5. Remind them to click through the portal before adding to cart, and to check the rate on the portal's site, since rates change.
+6. If a result looks wrong, or a store or portal is missing, call `submit_feedback` with a category and a short message. Do not include passwords, API keys or other secrets.
 
 ## Don't
 - Don't claim a rate is guaranteed.
